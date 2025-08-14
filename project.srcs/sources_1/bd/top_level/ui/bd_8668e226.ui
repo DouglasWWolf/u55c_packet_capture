@@ -1,0 +1,37 @@
+{
+   "ActiveEmotionalView":"No Loops",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-527,-391",
+   "DisplayTieOff":"1",
+   "ExpandedHierarchyInLayout":"",
+   "No Loops_ExpandedHierarchyInLayout":"",
+   "No Loops_Layout":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port port-id_ram_clk -pg 1 -lvl 0 -x 0 -y 60 -defaultsOSRD
+preplace port port-id_sys_reset -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace portBus resetn_out -pg 1 -lvl 3 -x 540 -y 60 -defaultsOSRD
+preplace inst xpm_cdc_gen_0 -pg 1 -lvl 1 -x 120 -y 40 -defaultsOSRD -pinDir dest_clk left -pinY dest_clk 20L -pinDir dest_arst right -pinY dest_arst 20R -pinDir src_arst left -pinY src_arst 40L
+preplace inst reset_inverter -pg 1 -lvl 2 -x 370 -y 40 -defaultsOSRD -pinBusDir Op1 left -pinBusY Op1 20L -pinBusDir Res right -pinBusY Res 20R
+preplace netloc xpm_cdc_gen_0_dest_arst 1 1 1 NJ 60
+preplace netloc RAM_ram_clk 1 0 1 NJ 60
+preplace netloc zero_dout 1 0 1 NJ 80
+preplace netloc reset_inverter_Res 1 2 1 NJ 60
+levelinfo -pg 1 0 120 370 540
+pagesize -pg 1 -db -bbox -sgen -120 0 700 140
+",
+   "No Loops_ScaleFactor":"1.0",
+   "No Loops_TopLeft":"-313,-238",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 TLS
+#  -string -flagsOSRD
+preplace port port-id_ram_clk -pg 1 -lvl 0 -x 0 -y 50 -defaultsOSRD
+preplace port port-id_sys_reset -pg 1 -lvl 0 -x 0 -y 70 -defaultsOSRD
+preplace inst xpm_cdc_gen_0 -pg 1 -lvl 1 -x 120 -y 60 -defaultsOSRD
+preplace inst reset_inverter -pg 1 -lvl 2 -x 370 -y 60 -defaultsOSRD
+preplace netloc xpm_cdc_gen_0_dest_arst 1 1 1 N 60
+preplace netloc RAM_ram_clk 1 0 1 NJ 50
+preplace netloc zero_dout 1 0 1 NJ 70
+levelinfo -pg 1 0 120 370 520
+pagesize -pg 1 -db -bbox -sgen -120 0 520 120
+"
+}
+
