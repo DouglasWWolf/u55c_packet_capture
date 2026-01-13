@@ -66,8 +66,8 @@ preplace netloc qsfp1_clk_1 1 4 2 NJ 90 N
 levelinfo -pg 1 0 150 430 740 1270 1690 1860
 pagesize -pg 1 -db -bbox -sgen -140 0 2030 910
 ",
-   "No Loops_ScaleFactor":"0.56879",
-   "No Loops_TopLeft":"-135,-65",
+   "No Loops_ScaleFactor":"0.694829",
+   "No Loops_TopLeft":"-134,-62",
    "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
 #  -string -flagsOSRD
 preplace inst pcie_bridge -pg 1 -lvl 2 -x 480 -y -220 -defaultsOSRD

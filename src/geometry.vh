@@ -3,7 +3,7 @@ localparam[63:0] BANK0_BASE_ADDR      = 64'h10_0000_0000;
 localparam[63:0] BANK1_BASE_ADDR      = 64'h20_0000_0000;
 
 // Clock frequency of the units that our timestamps are reported in
-localparam       RAM_CLOCK_FREQ = 333250000;
+localparam       RAM_CLOCK_FREQ = 250000000;
 
 // AXI-MM interfaces prefer 4K writes for maximum efficiency
 localparam       RAM_BLOCK_SIZE       = 32'h1000;
